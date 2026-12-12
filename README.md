@@ -9,6 +9,11 @@ Llegan cajas de cartón (`Rigidbody`) que por fuera se ven iguales pero tienen d
 - Build jugable (itch.io): **[tamara1001.itch.io/clasificacioncajas](https://tamara1001.itch.io/clasificacioncajas)**
 - Video (YouTube): **[youtu.be/B60GItKLTd4](https://youtu.be/B60GItKLTd4)**
 
+<p align="center">
+  <img src="docs/capturas/estacion-1.webp" alt="La estación: rodillo, mesa giratoria y carro elevador" width="49%" />
+  <img src="docs/capturas/estacion-2.webp" alt="Una caja de 12 cm llegando a la mesa" width="49%" />
+</p>
+
 ## Controles
 
 | Tecla | Acción |
