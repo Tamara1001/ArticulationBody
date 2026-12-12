@@ -6,8 +6,8 @@ Llegan cajas de cartón (`Rigidbody`) que por fuera se ven iguales pero tienen d
 
 ## Enlaces
 
-- Build jugable (itch.io): **[COMPLETAR: link de itch.io]** <!-- LINK itch.io -->
-- Video (YouTube): **[COMPLETAR: link de YouTube]** <!-- LINK YouTube -->
+- Build jugable (itch.io): **[tamara1001.itch.io/clasificacioncajas](https://tamara1001.itch.io/clasificacioncajas)**
+- Video (YouTube): **[youtu.be/B60GItKLTd4](https://youtu.be/B60GItKLTd4)**
 
 ## Controles
 

@@ -74,5 +74,5 @@ Detalle completo (posiciones de reposo, geometría, lecciones de las pruebas): [
 ## 5. Enlaces
 
 - Repositorio: https://github.com/Tamara1001/ArticulationBody
-- Build en itch.io: <!-- LINK itch.io -->
-- Video en YouTube: <!-- LINK YouTube -->
+- Build en itch.io: https://tamara1001.itch.io/clasificacioncajas
+- Video en YouTube: https://youtu.be/B60GItKLTd4
